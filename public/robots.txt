@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://shibu-patil.github.io/shucom/sitemap.xml

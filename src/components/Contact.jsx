@@ -233,8 +233,7 @@ export default function Contact() {
 
               <label>
                 <span className="field-label">What do you need?</span>
-                <div style={{padding:"0px px"}} className='select'>
-                <select name="service" defaultValue=""  style={{border:"none"}}>
+                <select name="service" defaultValue="">
                   <option value="" disabled>
                     Select a service
                   </option>
@@ -245,8 +244,6 @@ export default function Contact() {
                   ))}
                   <option value="Something else">Something else</option>
                 </select>
-                </div>
-
               </label>
 
               <label>

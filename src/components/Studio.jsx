@@ -46,11 +46,12 @@ export default function Studio() {
           <div className="studio-collage" data-reveal style={{ '--d': '120ms' }}>
             <figure className="collage-photo collage-events">
               <img
-                src={asset('/images/studio-events.jpg')}
+                src={asset('/images/opt/studio-events.jpg')}
                 alt="Confetti falling over a packed event crowd"
-                width="1600"
-                height="1067"
+                width="1400"
+                height="933"
                 loading="lazy"
+                decoding="async"
               />
               <figcaption>
                 <span>Event production</span>
@@ -60,21 +61,23 @@ export default function Studio() {
 
             <figure className="collage-photo collage-team">
               <img
-                src={asset('/images/studio-team.jpg')}
+                src={asset('/images/opt/studio-team.jpg')}
                 alt="Creative team collaborating around a table"
-                width="1600"
-                height="1067"
+                width="1400"
+                height="933"
                 loading="lazy"
+                decoding="async"
               />
             </figure>
 
             <figure className="collage-photo collage-design">
               <img
-                src={asset('/images/studio-design.jpg')}
+                src={asset('/images/opt/studio-design.jpg')}
                 alt="Designer sketching artwork on a tablet beside printed proofs"
-                width="1280"
-                height="1600"
+                width="1120"
+                height="1400"
                 loading="lazy"
+                decoding="async"
               />
             </figure>
 

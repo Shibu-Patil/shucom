@@ -132,12 +132,20 @@ export default function Hero() {
           <div className="hero-blob" aria-hidden="true" />
 
           <figure className="hero-photo hero-photo-main">
-            <img
-              src={asset('/images/Promotions_4.jpg')}
-              alt="SBI customer outreach exhibition stall by Subhashree Communications"
-              width="1600"
-              height="780"
-            />
+            <picture>
+              <source
+                srcSet={asset('/images/opt/hero/Promotions_4.webp')}
+                type="image/webp"
+              />
+              <img
+                src={asset('/images/opt/hero/Promotions_4.jpg')}
+                alt="SBI customer outreach exhibition stall by Subhashree Communications"
+                width="640"
+                height="272"
+                fetchPriority="high"
+                decoding="async"
+              />
+            </picture>
             <figcaption>
               <span>SBI</span> Customer outreach
             </figcaption>
@@ -145,11 +153,12 @@ export default function Hero() {
 
           <figure className="hero-photo hero-photo-sub">
             <img
-              src={asset('/images/Promotions_5.jpg')}
+              src={asset('/images/opt/hero/Promotions_5.jpg')}
               alt="Illuminated TPWODL rooftop signage at night"
-              width="1600"
-              height="860"
+              width="640"
+              height="352"
               loading="lazy"
+              decoding="async"
             />
             <figcaption>
               <span>TPWODL</span> Glow signage

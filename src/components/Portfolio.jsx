@@ -145,9 +145,10 @@ export default function Portfolio() {
                 className="portfolio-image"
                 src={active.src}
                 alt={active.alt}
-                width="1600"
-                height="1000"
+                width="1024"
+                height="640"
                 loading={index === 0 ? 'eager' : 'lazy'}
+                decoding="async"
               />
               <span className="portfolio-shade" aria-hidden="true" />
               <span className="deck-index" key={`index-${active.id}`}>
@@ -261,11 +262,12 @@ export default function Portfolio() {
               aria-current={itemIndex === index ? 'true' : undefined}
             >
               <img
-                src={item.src}
+                src={item.thumb}
                 alt=""
                 width="160"
                 height="100"
                 loading="lazy"
+                decoding="async"
               />
               <span className="thumb-index" aria-hidden="true">
                 {String(itemIndex + 1).padStart(2, '0')}
@@ -308,7 +310,7 @@ export default function Portfolio() {
             className="lightbox-figure"
             onClick={(event) => event.stopPropagation()}
           >
-            <img key={active.id} src={active.src} alt={active.alt} />
+            <img key={active.id} src={active.full} alt={active.alt} />
             <figcaption>
               <span className="lightbox-tag">{active.tag}</span>
               <strong>{active.title}</strong>

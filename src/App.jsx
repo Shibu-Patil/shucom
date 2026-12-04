@@ -13,9 +13,11 @@ import Presence from './components/Presence'
 import Contact from './components/Contact'
 import Footer from './components/Footer'
 import { useRevealOnScroll } from './hooks/useRevealOnScroll'
+import { useHashScroll } from './hooks/useHashScroll'
 
 export default function App() {
   useRevealOnScroll()
+  useHashScroll(true)
 
   return (
     <>

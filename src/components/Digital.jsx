@@ -96,11 +96,12 @@ export default function Digital() {
 
                   <div className="phone-photo">
                     <img
-                      src={asset('/images/Promotions_5.jpg')}
+                      src={asset('/images/opt/thumb/Promotions_5.jpg')}
                       alt="Illuminated TPWODL rooftop signage at night"
-                      width="1600"
-                      height="860"
+                      width="320"
+                      height="172"
                       loading="lazy"
+                      decoding="async"
                     />
                     <span className="phone-tag">Outdoor</span>
                   </div>

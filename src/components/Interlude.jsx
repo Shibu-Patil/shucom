@@ -7,11 +7,12 @@ export default function Interlude() {
     <section className="interlude" aria-label="Campaigns in the field">
       <div className="interlude-bg" aria-hidden="true">
         <img
-          src={asset('/images/studio-venue.jpg')}
+          src={asset('/images/opt/studio-venue.jpg')}
           alt=""
-          width="1600"
-          height="1068"
+          width="1400"
+          height="935"
           loading="lazy"
+          decoding="async"
         />
       </div>
       <div className="interlude-overlay" aria-hidden="true" />

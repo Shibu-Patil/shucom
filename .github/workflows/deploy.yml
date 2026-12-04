@@ -38,6 +38,7 @@ jobs:
         run: npm run build
         env:
           VITE_CONTACT_API_URL: ${{ vars.VITE_CONTACT_API_URL }}
+          VITE_SITE_URL: ${{ vars.VITE_SITE_URL || 'https://shibu-patil.github.io/shucom/' }}
 
       - name: Set Pages build type to GitHub Actions
         env:

@@ -40,7 +40,6 @@
   max-height: 760px;
   border-radius: 50%;
   background: radial-gradient(circle, rgba(47, 107, 255, 0.32), transparent 66%);
-  filter: blur(38px);
   pointer-events: none;
 }
 
@@ -53,7 +52,6 @@
   max-height: 900px;
   border-radius: 50%;
   background: radial-gradient(circle, rgba(255, 95, 24, 0.28), transparent 66%);
-  filter: blur(34px);
   transform: translate3d(
     calc(var(--px, 0) * -34px),
     calc(var(--py, 0) * -34px),
@@ -256,7 +254,7 @@
 
 .hero-title {
   font-family: var(--font-display);
-  font-size: clamp(4.6rem, 9.4vw, 9rem);
+  font-size: clamp(4.2rem, 8.5vw, 8rem);
   font-weight: 400;
   line-height: 0.82;
   letter-spacing: 0.005em;
@@ -450,7 +448,6 @@
     rgba(255, 90, 31, 0.55),
     rgba(255, 90, 31, 0) 66%
   );
-  filter: blur(8px);
   opacity: 0.7;
   transform: translate3d(
     calc(var(--px, 0) * 18px),
@@ -467,6 +464,12 @@
   border-radius: 24px;
   background: var(--ink-2);
   box-shadow: 0 40px 80px -42px rgba(0, 0, 0, 0.85);
+}
+
+.hero-photo picture {
+  display: block;
+  width: 100%;
+  height: 100%;
 }
 
 .hero-photo img {
@@ -2415,7 +2418,7 @@
 }
 
 .presence-stat-value {
-  color: var(--orange);
+  color: var(--orange-deep);
   font-family: var(--font-display);
   font-size: clamp(2.6rem, 4vw, 3.6rem);
   line-height: 0.9;
@@ -2792,7 +2795,6 @@
 }
 
 .contact-form-card input,
-.contact-form-card .select,
 .contact-form-card select,
 .contact-form-card textarea {
   width: 100%;
@@ -2814,8 +2816,24 @@
   color: rgba(122, 103, 87, 0.55);
 }
 
+.contact-form-card input,
+.contact-form-card select {
+  min-height: 50px;
+}
+
+.contact-form-card select {
+  cursor: pointer;
+  padding-right: 2.75rem;
+  appearance: none;
+  -webkit-appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='14' viewBox='0 0 24 24' fill='none' stroke='%23615d6e' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 1rem center;
+  background-size: 14px;
+}
+
 .contact-form-card input:focus,
-.contact-form-card .select:focus,
+.contact-form-card select:focus,
 .contact-form-card textarea:focus {
   border-color: var(--orange);
   background: var(--white);
@@ -3751,3 +3769,4 @@
   background: var(--orange);
   color: var(--ink);
 }
+

@@ -282,7 +282,10 @@ export const PORTFOLIO = Array.from({ length: 31 }, (_, index) => {
 
   return {
     id: n,
-    src: asset(`/images/Promotions_${n}.jpg`),
+    // Optimised for the carousel; the original is kept for the lightbox.
+    src: asset(`/images/opt/Promotions_${n}.jpg`),
+    thumb: asset(`/images/opt/thumb/Promotions_${n}.jpg`),
+    full: asset(`/images/Promotions_${n}.jpg`),
     ...meta,
   }
 })
