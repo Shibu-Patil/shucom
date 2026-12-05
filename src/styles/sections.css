@@ -192,7 +192,8 @@
 }
 
 .pill-3m b {
-  font-size: 0.78rem;
+  font-size: 0.82rem;
+  font-weight: 800;
   letter-spacing: 0.06em;
   color: #fff;
   -webkit-text-fill-color: #fff;
