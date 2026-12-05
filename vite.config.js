@@ -108,6 +108,21 @@ function inlineCss() {
         html = html.replace('</head>', `<style>${css}</style></head>`)
       }
 
+      // Vite's preload helper references the CSS chunk as a dependency of the
+      // lazy main bundle. Since the CSS is inlined in <head>, drop those
+      // references so the browser never fetches it a second time.
+      for (const file of readdirSync(assetsDir).filter((f) => f.endsWith('.js'))) {
+        const path = resolve(assetsDir, file)
+        const js = readFileSync(path, 'utf8')
+        let next = js
+          .replace(/,\s*["']assets\/[^"']+\.css["']/g, '')
+          .replace(/["']assets\/[^"']+\.css["'],\s*/g, '')
+          .replace(/["'][^"']*\.css["']/g, '""')
+        // If the lazy main chunk imported the CSS, remove that import too.
+        next = next.replace(/import\s*["'][^"']+\.css["'];?/g, '')
+        if (next !== js) writeFileSync(path, next)
+      }
+
       writeFileSync(htmlPath, html)
     },
   }
