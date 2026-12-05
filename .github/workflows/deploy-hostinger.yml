@@ -21,6 +21,7 @@ jobs:
         env:
           VITE_CONTACT_API_URL: ${{ vars.VITE_CONTACT_API_URL }}
           VITE_SITE_URL: ${{ vars.VITE_SITE_URL }}
+          BASE_PATH: /
 
       - name: Upload dist via FTP
         uses: SamKirkland/FTP-Deploy-Action@v4.3.5
