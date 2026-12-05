@@ -20,7 +20,7 @@ jobs:
       - run: npm run build
         env:
           VITE_CONTACT_API_URL: ${{ vars.VITE_CONTACT_API_URL }}
-          VITE_SITE_URL: ${{ vars.VITE_SITE_URL }}
+          VITE_SITE_URL: https://subhashreecommunications.com/
           BASE_PATH: /
 
       - name: Upload dist via FTP
