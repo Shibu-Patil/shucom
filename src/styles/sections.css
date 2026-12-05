@@ -184,7 +184,7 @@
 }
 
 .pill-3m-kicker {
-  color: var(--muted-light);
+  color: rgba(255, 255, 255, 0.85);
   font-size: 0.56rem;
   font-weight: 600;
   letter-spacing: 0.18em;
@@ -194,17 +194,9 @@
 .pill-3m b {
   font-size: 0.78rem;
   letter-spacing: 0.06em;
-  background: linear-gradient(
-    100deg,
-    var(--orange-soft),
-    #ffe3cc 46%,
-    var(--orange-soft)
-  );
-  background-size: 220% 100%;
-  -webkit-background-clip: text;
-  background-clip: text;
-  -webkit-text-fill-color: transparent;
-  animation: pillTextFlow 4s ease-in-out infinite alternate;
+  color: #fff;
+  -webkit-text-fill-color: #fff;
+  background: none;
 }
 
 .pill-3m:hover {
